@@ -1,4 +1,6 @@
 # AI Pond Intelligence Platform
+
+**Live:** https://pond-public.vercel.app — FastAPI app with the real analysis pipeline and an offline synthetic demo.
 **Geospatial Decision Support System for Village Pond Planning**
 
 The AI Pond Intelligence Platform is a geospatial decision support platform designed for preliminary planning and ranking of village pond locations. It integrates terrain processing, hydrological modeling, rainfall estimation, runoff calculation, beneficiary-proximity analysis, land-use filtering, and TOPSIS-based multi-factor suitability scoring into an interactive dark command-center web application.
